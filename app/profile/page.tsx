@@ -43,7 +43,7 @@ export default function ProfilePage() {
   };
 
   return (
-    <section className="max-w-4xl mx-auto px-6 pt-12 pb-20">
+    <section className="max-w-4xl mx-auto px-6 pt-28 pb-20">
       <h1 className="font-serif text-4xl mb-3">Profile</h1>
       <p className="text-[var(--muted)] mb-8 max-w-2xl">
         Personalize questions and feedback. This stacks on top of your project&apos;s{" "}

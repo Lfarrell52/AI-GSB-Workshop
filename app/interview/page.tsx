@@ -145,7 +145,7 @@ export default function InterviewPage() {
   };
 
   return (
-    <section className="max-w-6xl mx-auto px-6 pt-10 pb-24 grid md:grid-cols-[320px_1fr] gap-8">
+    <section className="max-w-6xl mx-auto px-6 pt-28 pb-24 grid md:grid-cols-[320px_1fr] gap-8">
       {/* Controls */}
       <aside className="card p-6 h-fit md:sticky md:top-24">
         <h2 className="font-serif text-xl mb-5">Setup</h2>
@@ -236,9 +236,7 @@ export default function InterviewPage() {
           <div className="card p-8">
             <div className="flex items-center gap-2 mb-4">
               <span className="chip">{type}</span>
-              <span className="chip" style={{ background: "rgba(251,191,36,0.1)", color: "#fbbf24", borderColor: "rgba(251,191,36,0.25)" }}>
-                {difficulty}
-              </span>
+              <span className="chip">{difficulty}</span>
             </div>
             <h2 className="font-serif text-2xl leading-snug mb-6">{question.question}</h2>
 
